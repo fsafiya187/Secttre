@@ -23,7 +23,7 @@ Built using **HTML**, **CSS**, and **JavaScript**, this project focuses on **cle
 
 ## 🖼 Demo  
 
-👉 **Live Demo:** [Click Here](#)
+👉 **Live Demo:** [Click Here](https://fsafiya187.github.io/Secttre/)
 
 ---
 
